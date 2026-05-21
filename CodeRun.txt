@@ -1,0 +1,6 @@
+   Steps to follow then see the result 
+1. cd Desktop/FutureCrop_Project
+
+2. pip install -r requirements.txt
+
+3. python app.py
